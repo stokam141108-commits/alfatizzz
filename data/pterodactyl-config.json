@@ -1,0 +1,9 @@
+{
+  "pterodactylDomain": "panz.xyzraa.biz.id",
+  "pterodactylApiKeyPTLA": "ptla_8nuYzBlXmnCBdOVOsPWg5cYI4sQpNhUZDDzNJXaUrQc",
+  "pterodactylApiKeyPTLC": "ptlc_nh3M6lA7jmsHgaGms4GLmtkVzgTdQWrlPLHRNBQeJXj",
+  "defaultLocationId": "1",
+  "defaultEggId": "15",
+  "defaultNestId": "5",
+  "apiWrapperUrl": "https://apiku-niki.vercel.app"
+}
